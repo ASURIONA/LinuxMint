@@ -1,0 +1,2 @@
+# LinuxMint
+Maquina virtual Linux
